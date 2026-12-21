@@ -8,4 +8,4 @@ Desarrollador junior en Rafaela, Argentina.
 TypeScript · React/Next.js · Node · Claude API
 
 ## 📫 Contacto
-lisandrolopez008@mail.com
+lisandrolopez008@gmail.com
